@@ -377,7 +377,7 @@ footer span {
 
     <div class="section-title">
         <h2>Contact <span>Us</span></h2>
-        <p>Let's discuss your security requirements.</p>
+        <p>Let's secure your home and business.</p>
     </div>
 
     <div class="contact-box">
@@ -386,17 +386,75 @@ footer span {
 
         <p>📍 Gorakhpur, Uttar Pradesh, India</p>
 
-        <p>📧 Contact details coming soon</p>
+        <br>
 
-        <p>📞 Phone / WhatsApp details coming soon</p>
-
-        <a href="mailto:YOUR-EMAIL@example.com" class="btn">
-            Send Email
+        <a class="btn" href="https://wa.me/91YOURNUMBER">
+            WhatsApp Enquiry
         </a>
+
+        <a class="btn" href="tel:+91YOURNUMBER">
+            Call Now
+        </a>
+
+        <a class="btn" href="mailto:YOUR-EMAIL">
+            Business Email
+        </a>
+
+        <hr style="margin:30px 0;">
+
+        <h3>Send Your Enquiry</h3>
+
+        <form onsubmit="sendEnquiry(event)">
+
+            <input id="customerName"
+            type="text"
+            placeholder="Your Name"
+            required>
+
+            <br><br>
+
+            <input id="customerCity"
+            type="text"
+            placeholder="Your City"
+            required>
+
+            <br><br>
+
+            <textarea id="customerMessage"
+            placeholder="Your CCTV Requirements"
+            required></textarea>
+
+            <br><br>
+
+            <button type="submit" class="btn">
+                Submit Enquiry
+            </button>
+
+        </form>
 
     </div>
 
 </section>
+
+<script>
+function sendEnquiry(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("customerName").value;
+    const city = document.getElementById("customerCity").value;
+    const message = document.getElementById("customerMessage").value;
+
+    const text = "New CCTV Enquiry\nName: " + name +
+        "\nCity: " + city +
+        "\nRequirement: " + message;
+
+    window.open(
+        "https://wa.me/91YOURNUMBER?text=" +
+        encodeURIComponent(text),
+        "_blank"
+    );
+}
+</script>
 
 </main>
 
