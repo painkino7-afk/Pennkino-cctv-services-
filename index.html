@@ -1,108 +1,410 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aslam CCTV Services</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <style>
-        body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f4f4; color:#333; }
-        header { background:#222; color:#fff; padding:20px 0; text-align:center; }
-        nav { display:flex; justify-content:center; gap:20px; background:#444; flex-wrap:wrap; }
-        nav a { color:#fff; text-decoration:none; padding:10px 15px; }
-        nav a:hover { background:#666; border-radius:5px; }
-        section { padding:50px 20px; text-align:center; }
-        .services { display:flex; justify-content:center; gap:30px; flex-wrap:wrap; }
-        .service-card { background:#fff; padding:20px; width:250px; box-shadow:0 0 10px rgba(0,0,0,0.1); border-radius:10px; }
-        .service-card img { width:100%; border-radius:10px; margin-bottom:15px; }
-        .contact-form { max-width:500px; margin:auto; background:#fff; padding:20px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1); }
-        .contact-form input, .contact-form textarea { width:100%; padding:10px; margin:10px 0; border-radius:5px; border:1px solid #ccc; }
-        .contact-form button { padding:10px 20px; border:none; background:#222; color:#fff; border-radius:5px; cursor:pointer; }
-        .contact-form button:hover { background:#555; }
-        .testimonials { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; }
-        .testimonial-card { background:#fff; padding:20px; width:250px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1); font-style:italic; }
-        .social-links a { color:#222; margin:0 10px; font-size:20px; text-decoration:none; }
-        .social-links a:hover { color:#007BFF; }
-        iframe { width:100%; height:300px; border:0; border-radius:10px; }
-        .admin-section { background:#eee; padding:20px; border-radius:10px; margin-top:30px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aslam CCTV Services | Security Solutions</title>
+
+<meta name="description" content="Professional CCTV installation, repair and security solutions in Gorakhpur, Uttar Pradesh.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #101a2c;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #35aaff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #35aaff;
+}
+
+.hero {
+    min-height: 570px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, #080d18 35%, #080d18c9),
+    url("https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=1400");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 62px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #35aaff;
+}
+
+.hero p {
+    color: #c5d0df;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #168bea;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #0069c5;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #35aaff;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.section-title span {
+    color: #35aaff;
+}
+
+.section-title p {
+    color: #aab7ca;
+}
+
+.services {
+    background: #0d1524;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #142137;
+    padding: 28px;
+    border: 1px solid #263b59;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #35aaff;
+}
+
+.card .icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #35aaff;
+}
+
+.card p {
+    color: #bac6d7;
+    font-size: 14px;
+}
+
+.about {
+    text-align: center;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    color: #bac6d7;
+}
+
+.features {
+    background: #0d1524;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact-box {
+    max-width: 700px;
+    margin: auto;
+    background: #142137;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #263b59;
+}
+
+.contact-box p {
+    color: #c5d0df;
+    margin: 12px 0;
+}
+
+footer {
+    background: #050912;
+    text-align: center;
+    padding: 25px;
+    color: #aab7ca;
+    border-top: 1px solid #263b59;
+}
+
+footer span {
+    color: #35aaff;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 75px 7%;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    <h1>Aslam CCTV Services</h1>
-    <p>Professional CCTV Installation & Support Across India</p>
+    <div class="logo">ASLAM CCTV</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#about">About</a>
-    <a href="#tenders">Private Tenders</a>
-    <a href="#contact">Contact</a>
-    <a href="#admin">Admin Login</a>
-</nav>
+<main>
 
-<section id="home">
-    <h2>Welcome to Aslam CCTV Services</h2>
-    <p>High-quality CCTV systems and professional installation for homes, malls, and offices.</p>
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <p>SMART SECURITY • PROFESSIONAL SOLUTIONS</p>
+
+        <h1>
+            Protect What<br>
+            Matters <span>Most.</span>
+        </h1>
+
+        <p>
+            Professional CCTV Installation, Security
+            Camera Solutions, Repairing and Maintenance
+            Services.
+        </p>
+
+        <a href="#contact" class="btn">
+            Get Free Quote →
+        </a>
+
+        <a href="#services" class="btn btn-outline">
+            Our Services
+        </a>
+
+    </div>
 </section>
 
-<section id="services">
-    <h2>Our Services</h2>
-    <div class="services">
-        <div class="service-card">
-            <img src="images/technician1.jpg" alt="CCTV Sale">
-            <h3>CCTV Sale</h3>
-            <p>Top quality cameras and equipment.</p>
+<section class="services" id="services">
+
+    <div class="section-title">
+        <h2>Our <span>Services</span></h2>
+        <p>Professional Security Solutions</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="icon">📹</div>
+            <h3>CCTV Installation</h3>
+            <p>Professional security camera installation for homes, offices and businesses.</p>
         </div>
-        <div class="service-card">
-            <img src="images/technician2.jpg" alt="Installation">
-            <h3>Installation</h3>
-            <p>Precise and secure camera installation.</p>
+
+        <div class="card">
+            <div class="icon">🛠️</div>
+            <h3>CCTV Repairing</h3>
+            <p>Camera troubleshooting, repairing and maintenance services.</p>
         </div>
-        <div class="service-card">
-            <img src="images/technician3.jpg" alt="Maintenance">
+
+        <div class="card">
+            <div class="icon">📡</div>
+            <h3>IP Camera Solutions</h3>
+            <p>Modern IP camera and network security installation.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>DVR & NVR Setup</h3>
+            <p>Recording systems, remote viewing and configuration.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏢</div>
+            <h3>Business Security</h3>
+            <p>Security solutions for shops, offices, malls and showrooms.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔧</div>
             <h3>Maintenance</h3>
-            <p>Full support for system issues.</p>
+            <p>Regular CCTV inspection and maintenance support.</p>
         </div>
+
     </div>
 </section>
 
-<section id="tenders">
-    <h2>Private / Corporate Tenders</h2>
-    <form class="contact-form" action="php/send_tender.php" method="POST">
-        <input type="text" name="company" placeholder="Company Name" required>
-        <input type="text" name="contact_person" placeholder="Contact Person" required>
-        <input type="text" name="phone" placeholder="Phone Number" required>
-        <input type="email" name="email" placeholder="Email" required>
-        <input type="text" name="location" placeholder="City / State" required>
-        <textarea name="details" placeholder="Project Details / Requirements" rows="5" required></textarea>
-        <button type="submit">Submit Request</button>
-    </form>
-</section>
+<section class="about" id="about">
 
-<section id="contact">
-    <h2>Contact Us</h2>
-    <p>Phone: +91 8574854369 | Email: penkino7@gmail.com</p>
-    <p>Location: Gorakhpur, India</p>
-</section>
-
-<section id="admin">
-    <h2>Admin / Technician Panel</h2>
-    <div class="admin-section">
-        <p>Login and manage technicians, assign local jobs:</p>
-        <form action="php/admin_login.php" method="POST">
-            <input type="text" name="username" placeholder="Username" required>
-            <input type="password" name="password" placeholder="Password" required>
-            <button type="submit">Login</button>
-        </form>
-        <p>Once logged in, you can add technicians and assign jobs based on city/location.</p>
+    <div class="section-title">
+        <h2>About <span>Us</span></h2>
     </div>
+
+    <div class="about-content">
+        <p>
+            Aslam CCTV Services provides professional
+            CCTV installation, repairing and security
+            solutions.
+
+            Our goal is to help homes and businesses
+            improve their security with reliable
+            technology and professional support.
+        </p>
+    </div>
+
 </section>
+
+<section class="features">
+
+    <div class="section-title">
+        <h2>Why Choose <span>Us?</span></h2>
+        <p>Our Commitment to Better Security</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="icon">⭐</div>
+            <h3>Professional Work</h3>
+            <p>Focused on quality installation and service.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤝</div>
+            <h3>Customer Support</h3>
+            <p>Friendly assistance for customer enquiries.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔒</div>
+            <h3>Security First</h3>
+            <p>Solutions designed around your security needs.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <div class="section-title">
+        <h2>Contact <span>Us</span></h2>
+        <p>Let's discuss your security requirements.</p>
+    </div>
+
+    <div class="contact-box">
+
+        <h3>ASLAM CCTV SERVICES</h3>
+
+        <p>📍 Gorakhpur, Uttar Pradesh, India</p>
+
+        <p>📧 Contact details coming soon</p>
+
+        <p>📞 Phone / WhatsApp details coming soon</p>
+
+        <a href="mailto:YOUR-EMAIL@example.com" class="btn">
+            Send Email
+        </a>
+
+    </div>
+
+</section>
+
+</main>
 
 <footer>
-    <p>© 2026 Aslam CCTV Services | All Rights Reserved</p>
+    <p>
+        © 2026 <span>Aslam CCTV Services</span>.
+        All Rights Reserved.
+    </p>
 </footer>
 
 </body>
